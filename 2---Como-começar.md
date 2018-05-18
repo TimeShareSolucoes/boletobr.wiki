@@ -14,9 +14,4 @@ Para começar, é recomendável que você baixe o nosso código fonte, e utilize
 - Com o código fonte baixado, acesse a pasta BoletoBR.
 - Abra o arquivo: BoletoBr.sln
 
-### Instalação
-O BoletoBr também é distribuído através de um pacote Nuget. Dessa forma não é necessário baixar o código fonte atualizado e compilar sempre que desejar uma versão mais recente.  
-Na sua aplicação .NET, instale o seguinte pacote:  
-> PM> Install-Package BoletoBr
-
 ### Utilizando  
